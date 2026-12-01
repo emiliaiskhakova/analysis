@@ -20,6 +20,8 @@
 
 - [Розничные продажи](examples/retail/) — три синтетических CSV и схема SQLite.
 - [Числовые ответы LLM](examples/llm/answers.csv) — вручную составленная фикстура для проверки оценщика.
+- [Распознавание цифр](notebooks/classical-ml/digits_classification.ipynb) — открытые изображения, включённые в scikit-learn. Отдельная загрузка файлов не требуется. [Документация набора](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html)
+- [Агрегация журнала событий](notebooks/analytics/partitioned_event_aggregation.ipynb) — лог генерируется кодом в ноутбуке. Остальные новые примеры перечислены в [обзоре тем архива](STUDY_NOTES.md).
 - Наблюдения для A/B-теста, временной ряд, сигналы двигателя и истории взаимодействий генерируются в соответствующих ноутбуках с фиксированными `seed`.
 
 ## Дополнительные исходные работы

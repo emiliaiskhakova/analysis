@@ -106,14 +106,16 @@ def analyze(observations: list[Observation], expected_treatment_share: float = 0
     }
 
 
-def demo_observations(seed: int = 2026, size: int = 20_000) -> list[Observation]:
+def demo_observations(seed: int = 2026, size: int = 20_000, treatment_effect: float = .025) -> list[Observation]:
+    if not -.04 <= treatment_effect <= .40:
+        raise ValueError("Treatment effect must keep all synthetic probabilities between zero and one")
     rng = Random(seed)
     observations = []
     for index in range(size):
         propensity = 0.04 + 0.56 * rng.betavariate(1.3, 2.6)
         before = sum(rng.random() < propensity for _ in range(12)) / 12
         treatment = rng.randrange(2)
-        converted = int(rng.random() < propensity + 0.025 * treatment)
+        converted = int(rng.random() < propensity + treatment_effect * treatment)
         observations.append(Observation(str(index), "B" if treatment else "A", before, converted))
     return observations
 

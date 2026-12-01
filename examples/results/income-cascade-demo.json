@@ -1,0 +1,90 @@
+{
+  "data": "synthetic",
+  "seed": 2026,
+  "features": [
+    "turnover",
+    "transaction_count",
+    "tenure",
+    "balance",
+    "regular_payments",
+    "season_sin",
+    "season_cos"
+  ],
+  "split": {
+    "train": {
+      "rows": 4000,
+      "months": [
+        1,
+        8
+      ]
+    },
+    "validation": {
+      "rows": 1000,
+      "months": [
+        9,
+        10
+      ]
+    },
+    "test": {
+      "rows": 1000,
+      "months": [
+        11,
+        12
+      ]
+    }
+  },
+  "target_segment_cutoff_train_p75": 98228.95183285204,
+  "routing": {
+    "chosen_probability_threshold": 0.45,
+    "validation_wmae_by_threshold": {
+      "0.25": 23083.74330769207,
+      "0.30": 22924.367139510832,
+      "0.35": 23073.56506526342,
+      "0.40": 22947.136100845266,
+      "0.45": 22473.820876738457,
+      "0.50": 22745.354460502956,
+      "0.55": 23202.18114860044,
+      "0.60": 23679.62257180929,
+      "0.65": 24159.69404944946,
+      "0.70": 24959.323953008596,
+      "0.75": 25633.688891946753
+    },
+    "test_weighted_roc_auc": 0.8782908685062302,
+    "predicted_high_share_test": 0.244,
+    "actual_high_share_test": 0.321
+  },
+  "test_wmae": {
+    "weighted_median": 34953.34411730641,
+    "single_regressor": 22323.605228923436,
+    "hard_cascade": 23422.571246742536,
+    "soft_cascade": 23257.141074940264
+  },
+  "test_by_month": {
+    "11": {
+      "weighted_median": 34005.623357517754,
+      "single_regressor": 23112.165271155016,
+      "hard_cascade": 24464.11896894928,
+      "soft_cascade": 23679.55271243213
+    },
+    "12": {
+      "weighted_median": 35898.46163206245,
+      "single_regressor": 21537.21124139906,
+      "hard_cascade": 22383.884497988223,
+      "soft_cascade": 22835.889738080892
+    }
+  },
+  "test_by_actual_segment": {
+    "below_train_p75": {
+      "weighted_median": 16165.770044312998,
+      "single_regressor": 19210.423423223452,
+      "hard_cascade": 19673.893239494017,
+      "soft_cascade": 17764.444362042635
+    },
+    "above_or_at_train_p75": {
+      "weighted_median": 72944.2343471252,
+      "single_regressor": 28618.85909119991,
+      "hard_cascade": 31002.88013212613,
+      "soft_cascade": 34364.08000567432
+    }
+  }
+}
