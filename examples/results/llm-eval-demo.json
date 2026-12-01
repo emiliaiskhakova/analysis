@@ -1,0 +1,374 @@
+{
+  "difficulty/Easy": {
+    "examples": 4,
+    "baseline": {
+      "correct": 4,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    "candidate": {
+      "correct": 4,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 4
+    }
+  },
+  "difficulty/Hard": {
+    "examples": 4,
+    "baseline": {
+      "correct": 2,
+      "incorrect": 1,
+      "invalid": 1,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.15003898915214947,
+        0.8499610108478506
+      ]
+    },
+    "candidate": {
+      "correct": 3,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.75,
+      "wilson_interval_95": [
+        0.30064184258240184,
+        0.9544127391902995
+      ]
+    },
+    "delta_accuracy": 0.25,
+    "paired": {
+      "improved": 1,
+      "regressed": 0,
+      "unchanged_correctness": 3
+    }
+  },
+  "difficulty/Medium": {
+    "examples": 4,
+    "baseline": {
+      "correct": 2,
+      "incorrect": 2,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.15003898915214947,
+        0.8499610108478506
+      ]
+    },
+    "candidate": {
+      "correct": 4,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.5,
+    "paired": {
+      "improved": 2,
+      "regressed": 0,
+      "unchanged_correctness": 2
+    }
+  },
+  "language/en": {
+    "examples": 6,
+    "baseline": {
+      "correct": 5,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.8333333333333334,
+      "wilson_interval_95": [
+        0.43649717781352987,
+        0.9699466302516935
+      ]
+    },
+    "candidate": {
+      "correct": 5,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.8333333333333334,
+      "wilson_interval_95": [
+        0.43649717781352987,
+        0.9699466302516935
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 6
+    }
+  },
+  "language/en/difficulty/Easy": {
+    "examples": 2,
+    "baseline": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "candidate": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 2
+    }
+  },
+  "language/en/difficulty/Hard": {
+    "examples": 2,
+    "baseline": {
+      "correct": 1,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ]
+    },
+    "candidate": {
+      "correct": 1,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 2
+    }
+  },
+  "language/en/difficulty/Medium": {
+    "examples": 2,
+    "baseline": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "candidate": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 2
+    }
+  },
+  "language/ru": {
+    "examples": 6,
+    "baseline": {
+      "correct": 3,
+      "incorrect": 2,
+      "invalid": 1,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.1876163064826506,
+        0.8123836935173494
+      ]
+    },
+    "candidate": {
+      "correct": 6,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.6096657120978346,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.5,
+    "paired": {
+      "improved": 3,
+      "regressed": 0,
+      "unchanged_correctness": 3
+    }
+  },
+  "language/ru/difficulty/Easy": {
+    "examples": 2,
+    "baseline": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "candidate": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.0,
+    "paired": {
+      "improved": 0,
+      "regressed": 0,
+      "unchanged_correctness": 2
+    }
+  },
+  "language/ru/difficulty/Hard": {
+    "examples": 2,
+    "baseline": {
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 1,
+      "missing": 0,
+      "accuracy": 0.5,
+      "wilson_interval_95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ]
+    },
+    "candidate": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "delta_accuracy": 0.5,
+    "paired": {
+      "improved": 1,
+      "regressed": 0,
+      "unchanged_correctness": 1
+    }
+  },
+  "language/ru/difficulty/Medium": {
+    "examples": 2,
+    "baseline": {
+      "correct": 0,
+      "incorrect": 2,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.0,
+      "wilson_interval_95": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    "candidate": {
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "wilson_interval_95": [
+        0.34238022750665303,
+        1.0
+      ]
+    },
+    "delta_accuracy": 1.0,
+    "paired": {
+      "improved": 2,
+      "regressed": 0,
+      "unchanged_correctness": 0
+    }
+  },
+  "overall": {
+    "examples": 12,
+    "baseline": {
+      "correct": 8,
+      "incorrect": 3,
+      "invalid": 1,
+      "missing": 0,
+      "accuracy": 0.6666666666666666,
+      "wilson_interval_95": [
+        0.39062208887279953,
+        0.8618799089087867
+      ]
+    },
+    "candidate": {
+      "correct": 11,
+      "incorrect": 1,
+      "invalid": 0,
+      "missing": 0,
+      "accuracy": 0.9166666666666666,
+      "wilson_interval_95": [
+        0.646120088858883,
+        0.9851349055950829
+      ]
+    },
+    "delta_accuracy": 0.25,
+    "paired": {
+      "improved": 3,
+      "regressed": 0,
+      "unchanged_correctness": 9
+    }
+  }
+}

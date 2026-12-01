@@ -1,0 +1,25 @@
+{
+  "cutoff_inclusive": 8,
+  "k": 10,
+  "training_catalog": 112,
+  "training_users": 450,
+  "excluded": {
+    "new_users": 0,
+    "no_novel_item": 0,
+    "cold_item": 0
+  },
+  "models": {
+    "popularity": {
+      "recall": 0.19777777777777777,
+      "ndcg": 0.1101905421226243,
+      "catalog_coverage": 0.16071428571428573,
+      "evaluated_users": 450
+    },
+    "itemknn": {
+      "recall": 0.7888888888888889,
+      "ndcg": 0.42434892295893806,
+      "catalog_coverage": 1.0,
+      "evaluated_users": 450
+    }
+  }
+}

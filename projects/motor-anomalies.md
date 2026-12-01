@@ -14,4 +14,4 @@
 | Accuracy | 0,775 | **0,925** |
 | ROC-AUC | 0,774 | **0,915** |
 
-[Исходные экспериментальные ноутбуки](https://github.com/emiliaiskhakova/vkr) · [Демонстрационный бейзлайн](../notebooks/05_motor_anomaly_baseline.ipynb)
+[Исходные экспериментальные ноутбуки](https://github.com/emiliaiskhakova/vkr) · [Демонстрационный бейзлайн](../notebooks/classical-ml/motor_anomaly_baseline.ipynb)

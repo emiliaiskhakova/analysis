@@ -6,18 +6,24 @@
 
 ## Оценка LLM на математических задачах
 
-Таблицы `allproblems1.xlsx` и `allproblems2.xlsx` находятся в репозитории исследования рядом с `agents.ipynb`. Их можно скачать отдельно для разбора исходного бенчмарка. Для [демонстрационного ноутбука](notebooks/04_llm_evaluation.ipynb) достаточно CSV из этого портфолио. [Таблица 1](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems1.xlsx) · [Таблица 2](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems2.xlsx) · [Исходный ноутбук](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/agents.ipynb)
+Таблицы `allproblems1.xlsx` и `allproblems2.xlsx` находятся в репозитории исследования рядом с `agents.ipynb`. Их можно скачать отдельно для разбора исходного бенчмарка. Для [демонстрационного ноутбука](notebooks/nlp/llm_evaluation.ipynb) достаточно CSV из этого портфолио. [Таблица 1](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems1.xlsx) · [Таблица 2](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems2.xlsx) · [Исходный ноутбук](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/agents.ipynb)
 
 ## Диагностика электродвигателей
 
-В репозитории ВКР находятся `createdatasets (2).ipynb` и ноутбуки экспериментов. Для компактного воспроизведения схемы оценки в портфолио есть [генератор синтетических сигналов](notebooks/05_motor_anomaly_baseline.ipynb). [Репозиторий ВКР](https://github.com/emiliaiskhakova/vkr)
+В репозитории ВКР находятся `createdatasets (2).ipynb` и ноутбуки экспериментов. Для компактного воспроизведения схемы оценки в портфолио есть [генератор синтетических сигналов](notebooks/classical-ml/motor_anomaly_baseline.ipynb). [Репозиторий ВКР](https://github.com/emiliaiskhakova/vkr)
 
 ## Рекомендательные системы
 
-В командном репозитории нужны `data/events.csv`, `data/item_features.csv` и `data/user_features.csv`, а также ноутбуки из корня. Доступ к исходным файлам выдаёт владелец репозитория. В [демонстрации ItemKNN](notebooks/06_itemknn_recommendations.ipynb) используются сгенерированные истории взаимодействий.
+В командном репозитории нужны `data/events.csv`, `data/item_features.csv` и `data/user_features.csv`, а также ноутбуки из корня. Доступ к исходным файлам выдаёт владелец репозитория. В [демонстрации ItemKNN](notebooks/classical-ml/itemknn_recommendations.ipynb) используются сгенерированные истории взаимодействий.
 
 ## Примеры в этом портфолио
 
 - [Розничные продажи](examples/retail/) — три синтетических CSV и схема SQLite.
 - [Числовые ответы LLM](examples/llm/answers.csv) — вручную составленная фикстура для проверки оценщика.
 - Наблюдения для A/B-теста, временной ряд, сигналы двигателя и истории взаимодействий генерируются в соответствующих ноутбуках с фиксированными `seed`.
+
+## Дополнительные исходные работы
+
+- **Сравнение GigaChat, DeepSeek и YandexGPT.** В репозитории есть ноутбук, `resdata.xlsx` и сборник заданий. [Исходный проект](https://github.com/emiliaiskhakova/LLM-analysis)
+- **Токсичность.** В репозитории доступны отдельные ноутбуки отбора данных, дерева и логистической регрессии, SVM и градиентного бустинга. Эксперименты читают подготовленные `train.csv`, `val.csv` и `test.csv`. [Исходный проект](https://github.com/emiliaiskhakova/advb)
+- **Доход клиентов.** В репозитории хакатона есть ноутбук построения модели и сохранённые предсказания. [Исходный проект](https://github.com/emiliaiskhakova/-Hack-Change)
