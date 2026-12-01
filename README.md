@@ -17,6 +17,8 @@
 
 ## Ноутбуки по направлениям
 
+[Исходные ноутбуки из архивов](notebooks/archive/) включают код Hadoop и Spark, четыре эксперимента по обучению с подкреплением, проекты по NLP, классификации изображений, байесовским методам и A/B-тестам.
+
 | Направление | Ноутбуки |
 | --- | --- |
 | [Аналитика](notebooks/analytics/) | [Агрегация событий и проверка SQL](notebooks/analytics/partitioned_event_aggregation.ipynb), [A/B-тест и CUPED](notebooks/analytics/ab_cuped.ipynb), [проверка A/A и SRM](notebooks/analytics/aa_sensitivity.ipynb), [SQL и розничная аналитика](notebooks/analytics/retail_sql.ipynb), [байесовский анализ долей](notebooks/analytics/bayes_small_samples.ipynb) |
@@ -57,5 +59,6 @@ python -m portfolio_lab.income_cascade
 ## Остальные кейсы
 
 - **Аналитика.** [A/B-тесты](projects/ab-testing.md) · [Розничная SQL-база](projects/retail-sql.md) · [Хранилище заказов](projects/order-warehouse.md).
-- **ML.** [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md) · [Сервис обучения и инференса](projects/ml-service.md).
-- **NLP.** [Сравнение трёх языковых моделей по баллам](projects/llm-model-comparison.md) · [Классификация и генерация текста](projects/nlp-practice.md).
+- **Большие данные.** [Обработка 286 млн событий Avito в Hadoop и Spark](projects/avito-mapreduce.md).
+- **ML.** [DQN, PPO и SAC](projects/reinforcement-learning.md) · [Прогноз спроса](projects/demand-forecast.md) · [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md) · [Сервис обучения и инференса](projects/ml-service.md).
+- **NLP.** [Классификация и генерация текста](projects/nlp-practice.md) · [Сравнение трёх языковых моделей по баллам](projects/llm-model-comparison.md) · [QA-ассистент с поиском по документам](projects/rag-assistant.md).
