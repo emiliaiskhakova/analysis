@@ -1,0 +1,23 @@
+# Где взять данные и код
+
+## Хранилище данных по заказам
+
+Командный репозиторий доступен в ветке `HW1`. В его `README.md` указан архив `mock_data.zip` размером около 49 МБ. Для запуска оригинала поместите CSV из архива в папку `init-script/sql/mock_data/` командного проекта. [Репозиторий](https://github.com/Airatich/HSE_FTiAD_DWH/tree/HW1) · [Архив с CSV](https://disk.360.yandex.ru/d/5KJFK2Ly0S0Drg)
+
+## Оценка LLM на математических задачах
+
+Таблицы `allproblems1.xlsx` и `allproblems2.xlsx` находятся в репозитории исследования рядом с `agents.ipynb`. Их можно скачать отдельно для разбора исходного бенчмарка. Для [демонстрационного ноутбука](notebooks/04_llm_evaluation.ipynb) достаточно CSV из этого портфолио. [Таблица 1](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems1.xlsx) · [Таблица 2](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/allproblems2.xlsx) · [Исходный ноутбук](https://github.com/emiliaiskhakova/Research-on-the-Use-of-LLM/blob/main/agents.ipynb)
+
+## Диагностика электродвигателей
+
+В репозитории ВКР находятся `createdatasets (2).ipynb` и ноутбуки экспериментов. Для компактного воспроизведения схемы оценки в портфолио есть [генератор синтетических сигналов](notebooks/05_motor_anomaly_baseline.ipynb). [Репозиторий ВКР](https://github.com/emiliaiskhakova/vkr)
+
+## Рекомендательные системы
+
+В командном репозитории нужны `data/events.csv`, `data/item_features.csv` и `data/user_features.csv`, а также ноутбуки из корня. Доступ к исходным файлам выдаёт владелец репозитория. В [демонстрации ItemKNN](notebooks/06_itemknn_recommendations.ipynb) используются сгенерированные истории взаимодействий.
+
+## Примеры в этом портфолио
+
+- [Розничные продажи](examples/retail/) — три синтетических CSV и схема SQLite.
+- [Числовые ответы LLM](examples/llm/answers.csv) — вручную составленная фикстура для проверки оценщика.
+- Наблюдения для A/B-теста, временной ряд, сигналы двигателя и истории взаимодействий генерируются в соответствующих ноутбуках с фиксированными `seed`.
