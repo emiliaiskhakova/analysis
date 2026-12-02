@@ -1,5 +1,7 @@
 # PDF-разборы проектов
 
+[Скачать общий PDF-каталог 19 проектов](project-catalog.pdf)
+
 Для каждого проекта здесь есть отдельный двухстраничный разбор. В PDF приведены исходный результат, этапы воспроизводимого эксперимента, график и измерения.
 
 | Проект | Файлы |
@@ -17,3 +19,9 @@
 | Классификация токсичных сообщений | [PDF](toxicity-classification.pdf) · [Полный ноутбук](../notebooks/nlp/toxicity_robustness.ipynb) · [Описание](../projects/toxicity-classification.md) |
 | Сравнение трёх LLM | [PDF](llm-model-comparison.pdf) · [Полный ноутбук](../notebooks/nlp/ordinal_llm_comparison.ipynb) · [Описание](../projects/llm-model-comparison.md) |
 | Классификация текстов и языковое моделирование | [PDF](nlp-practice.pdf) · [Полный ноутбук](../notebooks/nlp/language_modeling_and_sentiment.ipynb) · [Описание](../projects/nlp-practice.md) |
+| Эластичность спроса и оптимизация цены | [PDF](price-optimization.pdf) · [Полный ноутбук](../notebooks/classical-ml/retail_price_optimization.ipynb) · [Описание](../projects/price-optimization.md) |
+| Прогноз спроса по товарам и магазинам | [PDF](demand-forecast.pdf) · [Полный ноутбук](../notebooks/classical-ml/retail_demand_forecast.ipynb) · [Описание](../projects/demand-forecast.md) |
+| Прогноз солнечной активности | [PDF](solar-activity.pdf) · [Полный ноутбук](../notebooks/classical-ml/sunspot_forecast.ipynb) · [Описание](../projects/solar-activity.md) |
+| EM для смесей распределений | [PDF](em-mixtures.pdf) · [Полный ноутбук](../notebooks/classical-ml/em_mixtures.ipynb) · [Описание](../projects/em-mixtures.md) |
+| QA-ассистент с поиском по документам | [PDF](rag-assistant.pdf) · [Полный ноутбук](../notebooks/nlp/document_qa_retrieval.ipynb) · [Описание](../projects/rag-assistant.md) |
+| База данных для розничных продаж | [PDF](retail-sql.pdf) · [Полный ноутбук](../notebooks/analytics/retail_sql.ipynb) · [Описание](../projects/retail-sql.md) |

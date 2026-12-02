@@ -4,14 +4,16 @@
 
 ## Проекты из резюме
 
+[Каталог 19 проектов для выбора под вакансию](reports/project-catalog.pdf) · [Все ноутбуки и отчёты](reports/)
+
 В описаниях — постановка и результаты исходных работ. Ноутбуки содержат дополнительные эксперименты с сохранёнными графиками, метриками и проверками. Каждый PDF объединяет разбор исходной работы и результаты отдельного прогона.
 
 | Проект | Что можно проверить | Материалы |
 | --- | --- | --- |
+| [Hack&Change и прогноз дохода](projects/income-model.md) | Сквозной WMAE, калибровка и проверка маршрутизации каскада CatBoost. | [Полный ноутбук](notebooks/classical-ml/income_cascade.ipynb) · [PDF](reports/income-model.pdf) |
 | [Рекомендации с ItemKNN и CatBoost](projects/recommendations.md) | 1 000 209 рейтингов MovieLens, генерация кандидатов, CatBoostRanker и тест по времени. | [Полный ноутбук](notebooks/classical-ml/itemknn_recommendations.ipynb) · [PDF](reports/recommendations.pdf) |
 | [Сервис обучения и инференса моделей](projects/ml-service.md) | REST, реестр артефактов, проверка восстановления и задержки пакетных запросов. | [Полный ноутбук](notebooks/classical-ml/model_serving.ipynb) · [PDF](reports/ml-service.pdf) |
 | [Прогноз сальдо на следующий день](projects/balance-forecast.md) | Пять прогнозов, скользящая проверка, календарные признаки и реакция на CUSUM. | [Полный ноутбук](notebooks/classical-ml/balance_forecast.ipynb) · [PDF](reports/balance-forecast.pdf) |
-| [Hack&Change и прогноз дохода](projects/income-model.md) | Сквозной WMAE, калибровка и проверка маршрутизации каскада CatBoost. | [Полный ноутбук](notebooks/classical-ml/income_cascade.ipynb) · [PDF](reports/income-model.pdf) |
 | [Сессии пользователей Avito](projects/avito-mapreduce.md) | MapReduce, сессионная агрегация, сверка с SQL и разбиение нагрузки. | [Полный ноутбук](notebooks/analytics/avito_sessionization.ipynb) · [PDF](reports/avito-mapreduce.pdf) |
 | [Хранилище и когортная аналитика заказов](projects/order-warehouse.md) | Загрузка CDC, Data Vault, срезы на дату и перерасчёт опоздавших событий. | [Полный ноутбук](notebooks/analytics/order_warehouse.ipynb) · [PDF](reports/order-warehouse.pdf) |
 | [A/B-тесты и чувствительность метрик](projects/ab-testing.md) | Диагностика SRM, CUPED, бутстрэп, A/A, мощность и MDE. | [Полный ноутбук](notebooks/analytics/ab_cuped.ipynb) · [PDF](reports/ab-testing.pdf) |
@@ -64,9 +66,8 @@ python -m portfolio_lab.income_cascade
 
 Для своих данных замените `--demo` на `--observations path.csv` или `--events path.csv --cutoff N` соответственно. В рекомендациях `timestamp` и `cutoff` — целые числа в одной единице времени. В модуле A/B поле `converted` принимает 0 или 1, а `before` содержит измерение до эксперимента.
 
-## Остальные кейсы
+## Проекты для разных вакансий
 
-- **Аналитика.** [A/B-тесты](projects/ab-testing.md) · [Розничная SQL-база](projects/retail-sql.md) · [Хранилище заказов](projects/order-warehouse.md).
-- **Большие данные.** [Обработка 286 млн событий Avito в Hadoop и Spark](projects/avito-mapreduce.md).
-- **ML.** [DQN, PPO и SAC](projects/reinforcement-learning.md) · [Прогноз спроса](projects/demand-forecast.md) · [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md).
-- **NLP.** [Классификация и генерация текста](projects/nlp-practice.md) · [Сравнение трёх языковых моделей по баллам](projects/llm-model-comparison.md) · [QA-ассистент с поиском по документам](projects/rag-assistant.md).
+- **Розничная аналитика.** [Оптимизация цены](projects/price-optimization.md) · [Прогноз спроса](projects/demand-forecast.md) · [Розничная SQL-база](projects/retail-sql.md).
+- **Прогнозирование и статистика.** [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md).
+- **Поиск информации.** [QA-ассистент с поиском по документам](projects/rag-assistant.md).
