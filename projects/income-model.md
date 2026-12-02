@@ -1,6 +1,6 @@
 # Hack&Change 2025 — прогноз дохода для Альфа-Банка
 
-[Полный ноутбук](../notebooks/classical-ml/income_cascade.ipynb) · [PDF-разбор](../reports/income-model.pdf)
+[Ноутбук с анализом модели](../notebooks/classical-ml/income_cascade.ipynb) · [PDF-разбор](../reports/income-model.pdf)
 
 Эмилия участвовала в хакатоне Hack&Change 2025 в треке ML/Web. Альфа-Банк предоставил задачу прогноза дохода клиентов. Организатор мероприятия — Changellenge. [Описание хакатона от организатора](https://changellenge.com/our-cases/hack-change/) · [Описание задачи трека](https://h.careers/job/15c5fcf2-efc1-4ac0-aa14-1c58b0037516)
 
