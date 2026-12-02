@@ -1,6 +1,6 @@
 # Обучение агентов с подкреплением
 
-[Расширенный ноутбук](../notebooks/classical-ml/rl_policy_benchmark.ipynb) · [PDF-разбор](../reports/reinforcement-learning.pdf)
+[Полный ноутбук](../notebooks/classical-ml/rl_policy_benchmark.ipynb) · [PDF-разбор](../reports/reinforcement-learning.pdf)
 
 Четыре эксперимента охватывают табличные марковские процессы, DQN для кадров игры и методы обучения политики для непрерывных действий.
 

@@ -1,6 +1,6 @@
 # Классификация и генерация текста
 
-[Расширенный ноутбук](../notebooks/nlp/language_modeling_and_sentiment.ipynb) · [PDF-разбор](../reports/nlp-practice.pdf)
+[Полный ноутбук](../notebooks/nlp/language_modeling_and_sentiment.ipynb) · [PDF-разбор](../reports/nlp-practice.pdf)
 
 ## Классификация
 

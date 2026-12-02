@@ -1,6 +1,6 @@
 # Сравнение баллов трёх языковых моделей
 
-[Расширенный ноутбук](../notebooks/nlp/ordinal_llm_comparison.ipynb) · [PDF-разбор](../reports/llm-model-comparison.pdf)
+[Полный ноутбук](../notebooks/nlp/ordinal_llm_comparison.ipynb) · [PDF-разбор](../reports/llm-model-comparison.pdf)
 
 Предварительный эксперимент по математическим задачам в репозитории `LLM-analysis`. Сравниваются ответы GigaChat, DeepSeek и YandexGPT на общем наборе задач. В ноутбуке есть разбор распределения баллов, частот полностью решённых задач и итоговых сумм. [Исходный ноутбук](https://github.com/emiliaiskhakova/LLM-analysis/blob/main/LLM_analysis.ipynb)
 

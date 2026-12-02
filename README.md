@@ -8,18 +8,19 @@
 
 | Проект | Что можно проверить | Материалы |
 | --- | --- | --- |
-| [Рекомендации с ItemKNN и CatBoost](projects/recommendations.md) | 1 000 209 рейтингов MovieLens, генерация кандидатов, CatBoostRanker и тест по времени. | [Ноутбук](notebooks/classical-ml/itemknn_recommendations.ipynb) · [PDF](reports/recommendations.pdf) |
-| [Прогноз сальдо на следующий день](projects/balance-forecast.md) | Пять прогнозов, скользящая проверка, календарные признаки и реакция на CUSUM. | [Ноутбук](notebooks/classical-ml/balance_forecast.ipynb) · [PDF](reports/balance-forecast.pdf) |
-| [Hack&Change и прогноз дохода](projects/income-model.md) | Сквозной WMAE, калибровка и проверка маршрутизации каскада CatBoost. | [Ноутбук](notebooks/classical-ml/income_cascade.ipynb) · [PDF](reports/income-model.pdf) |
-| [Сессии пользователей Avito](projects/avito-mapreduce.md) | MapReduce, сессионная агрегация, сверка с SQL и разбиение нагрузки. | [Ноутбук](notebooks/analytics/avito_sessionization.ipynb) · [PDF](reports/avito-mapreduce.pdf) |
-| [Хранилище и когортная аналитика заказов](projects/order-warehouse.md) | Загрузка CDC, Data Vault, срезы на дату и перерасчёт опоздавших событий. | [Ноутбук](notebooks/analytics/order_warehouse.ipynb) · [PDF](reports/order-warehouse.pdf) |
-| [A/B-тесты и чувствительность метрик](projects/ab-testing.md) | Диагностика SRM, CUPED, бутстрэп, A/A, мощность и MDE. | [Ноутбук](notebooks/analytics/ab_cuped.ipynb) · [PDF](reports/ab-testing.pdf) |
-| [Диагностика электродвигателей](projects/motor-anomalies.md) | Спектральные признаки, пороги по валидации, тест на новых устройствах. | [Ноутбук](notebooks/classical-ml/motor_anomaly_baseline.ipynb) · [PDF](reports/motor-anomalies.pdf) |
-| [Обучение агентов с подкреплением](projects/reinforcement-learning.md) | Q-learning, SARSA, планировщик и проверка при смене вероятностей переходов. | [Ноутбук](notebooks/classical-ml/rl_policy_benchmark.ipynb) · [PDF](reports/reinforcement-learning.pdf) |
-| [Оценка LLM на математике](projects/llm-evaluation.md) | Контроль числового формата, проверка вычислений и парная оценка по задачам. | [Ноутбук](notebooks/nlp/llm_evaluation.ipynb) · [PDF](reports/llm-evaluation.pdf) |
-| [Классификация токсичных сообщений](projects/toxicity-classification.md) | Словарные и символьные TF-IDF, порог модерации и проверка переноса. | [Ноутбук](notebooks/nlp/toxicity_robustness.ipynb) · [PDF](reports/toxicity-classification.pdf) |
-| [Сравнение трёх LLM](projects/llm-model-comparison.md) | Воспроизведение исходных баллов и парные тесты на опубликованных оценках. | [Ноутбук](notebooks/nlp/ordinal_llm_comparison.ipynb) · [PDF](reports/llm-model-comparison.pdf) |
-| [Классификация текстов и языковое моделирование](projects/nlp-practice.md) | Публичный корпус рецензий, BPE, классификация, опечатки и n-граммные модели. | [Ноутбук](notebooks/nlp/language_modeling_and_sentiment.ipynb) · [PDF](reports/nlp-practice.pdf) |
+| [Рекомендации с ItemKNN и CatBoost](projects/recommendations.md) | 1 000 209 рейтингов MovieLens, генерация кандидатов, CatBoostRanker и тест по времени. | [Полный ноутбук](notebooks/classical-ml/itemknn_recommendations.ipynb) · [PDF](reports/recommendations.pdf) |
+| [Сервис обучения и инференса моделей](projects/ml-service.md) | REST, реестр артефактов, проверка восстановления и задержки пакетных запросов. | [Полный ноутбук](notebooks/classical-ml/model_serving.ipynb) · [PDF](reports/ml-service.pdf) |
+| [Прогноз сальдо на следующий день](projects/balance-forecast.md) | Пять прогнозов, скользящая проверка, календарные признаки и реакция на CUSUM. | [Полный ноутбук](notebooks/classical-ml/balance_forecast.ipynb) · [PDF](reports/balance-forecast.pdf) |
+| [Hack&Change и прогноз дохода](projects/income-model.md) | Сквозной WMAE, калибровка и проверка маршрутизации каскада CatBoost. | [Полный ноутбук](notebooks/classical-ml/income_cascade.ipynb) · [PDF](reports/income-model.pdf) |
+| [Сессии пользователей Avito](projects/avito-mapreduce.md) | MapReduce, сессионная агрегация, сверка с SQL и разбиение нагрузки. | [Полный ноутбук](notebooks/analytics/avito_sessionization.ipynb) · [PDF](reports/avito-mapreduce.pdf) |
+| [Хранилище и когортная аналитика заказов](projects/order-warehouse.md) | Загрузка CDC, Data Vault, срезы на дату и перерасчёт опоздавших событий. | [Полный ноутбук](notebooks/analytics/order_warehouse.ipynb) · [PDF](reports/order-warehouse.pdf) |
+| [A/B-тесты и чувствительность метрик](projects/ab-testing.md) | Диагностика SRM, CUPED, бутстрэп, A/A, мощность и MDE. | [Полный ноутбук](notebooks/analytics/ab_cuped.ipynb) · [PDF](reports/ab-testing.pdf) |
+| [Диагностика электродвигателей](projects/motor-anomalies.md) | Спектральные признаки, пороги по валидации, тест на новых устройствах. | [Полный ноутбук](notebooks/classical-ml/motor_anomaly_baseline.ipynb) · [PDF](reports/motor-anomalies.pdf) |
+| [Обучение агентов с подкреплением](projects/reinforcement-learning.md) | Q-learning, SARSA, планировщик и проверка при смене вероятностей переходов. | [Полный ноутбук](notebooks/classical-ml/rl_policy_benchmark.ipynb) · [PDF](reports/reinforcement-learning.pdf) |
+| [Оценка LLM на математике](projects/llm-evaluation.md) | Контроль числового формата, проверка вычислений и парная оценка по задачам. | [Полный ноутбук](notebooks/nlp/llm_evaluation.ipynb) · [PDF](reports/llm-evaluation.pdf) |
+| [Классификация токсичных сообщений](projects/toxicity-classification.md) | Словарные и символьные TF-IDF, порог модерации и проверка переноса. | [Полный ноутбук](notebooks/nlp/toxicity_robustness.ipynb) · [PDF](reports/toxicity-classification.pdf) |
+| [Сравнение трёх LLM](projects/llm-model-comparison.md) | Воспроизведение исходных баллов и парные тесты на опубликованных оценках. | [Полный ноутбук](notebooks/nlp/ordinal_llm_comparison.ipynb) · [PDF](reports/llm-model-comparison.pdf) |
+| [Классификация текстов и языковое моделирование](projects/nlp-practice.md) | Публичный корпус рецензий, BPE, классификация, опечатки и n-граммные модели. | [Полный ноутбук](notebooks/nlp/language_modeling_and_sentiment.ipynb) · [PDF](reports/nlp-practice.pdf) |
 
 ## Запуск ноутбуков
 
@@ -30,7 +31,7 @@ python -m pip install -r requirements-notebooks.txt
 python -m jupyter lab
 ```
 
-Откройте ноутбук, выберите ядро Python 3 и выполните **Restart Kernel and Run All**. Для MovieLens, Movie Reviews и сравнения баллов первый запуск загружает публичный файл и проверяет контрольную сумму. Кэш хранится в `.portfolio-data/`. Можно задать другой каталог переменной `PORTFOLIO_DATA_DIR`. Остальные эксперименты генерируют учебные данные локально. В ноутбуках указано, к какому набору относятся метрики.
+Откройте ноутбук, выберите ядро Python 3 и выполните **Restart Kernel and Run All**. Для MovieLens, Movie Reviews и сравнения баллов первый запуск загружает публичный файл и проверяет контрольную сумму. Кэш хранится в `.portfolio-data/`. Можно задать другой каталог переменной `PORTFOLIO_DATA_DIR`. Образцы Digits встроены в scikit-learn. Остальные эксперименты генерируют учебные данные локально. В ноутбуках указано, к какому набору относятся метрики.
 
 [Исходные ноутбуки из архивов](notebooks/archive/) · [Источники и наборы данных](DATA_SOURCES.md) · [Темы из архива и локальные примеры](STUDY_NOTES.md) · [Все PDF](reports/)
 
@@ -67,5 +68,5 @@ python -m portfolio_lab.income_cascade
 
 - **Аналитика.** [A/B-тесты](projects/ab-testing.md) · [Розничная SQL-база](projects/retail-sql.md) · [Хранилище заказов](projects/order-warehouse.md).
 - **Большие данные.** [Обработка 286 млн событий Avito в Hadoop и Spark](projects/avito-mapreduce.md).
-- **ML.** [DQN, PPO и SAC](projects/reinforcement-learning.md) · [Прогноз спроса](projects/demand-forecast.md) · [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md) · [Сервис обучения и инференса](projects/ml-service.md).
+- **ML.** [DQN, PPO и SAC](projects/reinforcement-learning.md) · [Прогноз спроса](projects/demand-forecast.md) · [Прогноз солнечной активности](projects/solar-activity.md) · [EM для смесей](projects/em-mixtures.md).
 - **NLP.** [Классификация и генерация текста](projects/nlp-practice.md) · [Сравнение трёх языковых моделей по баллам](projects/llm-model-comparison.md) · [QA-ассистент с поиском по документам](projects/rag-assistant.md).
