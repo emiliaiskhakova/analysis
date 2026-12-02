@@ -1,6 +1,6 @@
 # Прогноз солнечной активности
 
-[Полный ноутбук](../notebooks/classical-ml/sunspot_forecast.ipynb) · [PDF-разбор](../reports/solar-activity.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/sunspot_forecast.ipynb) · [PDF-разбор](../reports/solar-activity.pdf)
 
 Курсовой проект по моделированию космической погоды НИУ ВШЭ, 2023. Целевая переменная — число солнечных пятен.
 

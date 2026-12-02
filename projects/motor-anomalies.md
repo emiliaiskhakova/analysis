@@ -1,6 +1,6 @@
 # Диагностика аномалий электродвигателей
 
-[Полный ноутбук](../notebooks/classical-ml/motor_anomaly_baseline.ipynb) · [PDF-разбор](../reports/motor-anomalies.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/motor_anomaly_baseline.ipynb) · [PDF-разбор](../reports/motor-anomalies.pdf)
 
 Бакалаврская ВКР НИУ ВШЭ, 2024.
 

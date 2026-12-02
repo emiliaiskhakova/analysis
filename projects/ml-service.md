@@ -1,6 +1,6 @@
 # Сервис обучения и инференса моделей
 
-[Полный ноутбук](../notebooks/classical-ml/model_serving.ipynb) · [PDF-разбор](../reports/ml-service.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/model_serving.ipynb) · [PDF-разбор](../reports/ml-service.pdf)
 
 Проект курса MLOps ФТиАД НИУ ВШЭ, 2025. Задача — дать клиенту единый интерфейс к обучению и предсказаниям с сохранением идентификатора модели между запросами.
 

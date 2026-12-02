@@ -1,6 +1,6 @@
 # Прогноз сальдо на следующий день
 
-[Полный ноутбук](../notebooks/classical-ml/balance_forecast.ipynb) · [PDF-разбор](../reports/balance-forecast.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/balance_forecast.ipynb) · [PDF-разбор](../reports/balance-forecast.pdf)
 
 Проект ФТиАД НИУ ВШЭ, 2025. Цель — прогнозировать сальдо на следующий день с абсолютной ошибкой до **0,42**. Сравнение на временной истории позволяло оценить, насколько часто модели укладываются в этот допуск.
 

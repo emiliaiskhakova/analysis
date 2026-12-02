@@ -1,6 +1,6 @@
 # База данных для розничных продаж
 
-[Полный ноутбук](../notebooks/analytics/retail_sql.ipynb) · [PDF-разбор](../reports/retail-sql.pdf)
+[Отчетный ноутбук](../notebooks/analytics/retail_sql.ipynb) · [PDF-разбор](../reports/retail-sql.pdf)
 
 Проект SQL-базы для бренда одежды с магазинами в нескольких городах.
 

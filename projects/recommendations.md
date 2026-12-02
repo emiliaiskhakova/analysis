@@ -1,6 +1,6 @@
 # Рекомендации с ItemKNN и CatBoost
 
-[Полный ноутбук](../notebooks/classical-ml/itemknn_recommendations.ipynb) · [PDF-разбор](../reports/recommendations.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/itemknn_recommendations.ipynb) · [PDF-разбор](../reports/recommendations.pdf)
 
 Задача проекта НИУ ВШЭ — вернуть пользователю десять релевантных объектов по его истории. Генераторы сокращают каталог до набора кандидатов, а вторая модель решает, какие из них показать первыми.
 

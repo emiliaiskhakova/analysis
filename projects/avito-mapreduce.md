@@ -1,6 +1,6 @@
 # Обработка событий Avito в Hadoop и Spark
 
-[Полный ноутбук](../notebooks/analytics/avito_sessionization.ipynb) · [PDF-разбор](../reports/avito-mapreduce.pdf)
+[Отчетный ноутбук](../notebooks/analytics/avito_sessionization.ipynb) · [PDF-разбор](../reports/avito-mapreduce.pdf)
 
 Проект обрабатывает визиты из набора Avito Context Ad Clicks. Для каждого пользователя требуется найти продолжительность его самой длинной сессии. Соседние события с интервалом до 15 минут включительно считаются одной сессией. Второй этап формирует топ-10.
 

@@ -1,6 +1,6 @@
 # Хранилище данных для аналитики заказов
 
-[Полный ноутбук](../notebooks/analytics/order_warehouse.ipynb) · [PDF-разбор](../reports/order-warehouse.pdf)
+[Отчетный ноутбук](../notebooks/analytics/order_warehouse.ipynb) · [PDF-разбор](../reports/order-warehouse.pdf)
 
 Проект НИУ ВШЭ. Цель — объединить историю клиентов, заказов и доставок, чтобы анализировать поведение когорт и отслеживать изменения статусов между источниками.
 

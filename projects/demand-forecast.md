@@ -1,6 +1,6 @@
 # Прогноз спроса по товарам и локациям
 
-[Полный ноутбук](../notebooks/classical-ml/retail_demand_forecast.ipynb) · [PDF-разбор](../reports/demand-forecast.pdf)
+[Отчетный ноутбук](../notebooks/classical-ml/retail_demand_forecast.ipynb) · [PDF-разбор](../reports/demand-forecast.pdf)
 
 В проекте подготовлены признаки по календарю, ценам и скидкам. Для товаров и локаций добавлены исторические агрегаты и положение записи в последовательности наблюдений.
 
