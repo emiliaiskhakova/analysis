@@ -1,0 +1,7 @@
+-r requirements-ml.txt
+catboost==1.2.10
+matplotlib==3.10.8
+openpyxl==3.1.5
+pandas==3.1.2
+statsmodels==0.14.5
+jupyterlab>=4.3,<5

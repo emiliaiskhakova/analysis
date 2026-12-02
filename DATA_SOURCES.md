@@ -31,3 +31,9 @@
 - **Сравнение GigaChat, DeepSeek и YandexGPT.** В репозитории есть ноутбук, `resdata.xlsx` и сборник заданий. [Исходный проект](https://github.com/emiliaiskhakova/LLM-analysis)
 - **Токсичность.** В репозитории доступны отдельные ноутбуки отбора данных, дерева и логистической регрессии, SVM и градиентного бустинга. Эксперименты читают подготовленные `train.csv`, `val.csv` и `test.csv`. [Исходный проект](https://github.com/emiliaiskhakova/advb)
 - **Доход клиентов.** В репозитории хакатона есть ноутбук построения модели и сохранённые предсказания. [Исходный проект](https://github.com/emiliaiskhakova/-Hack-Change)
+
+## Публичные данные расширенных ноутбуков
+
+- Рекомендации используют 1 000 209 рейтингов MovieLens. Архив загружается при первом запуске и проверяется по SHA-256. [MovieLens 1M](https://grouplens.org/datasets/movielens/1m/)
+- Ноутбук по тональности и языковому моделированию использует NLTK Movie Reviews. [Корпуса NLTK](https://www.nltk.org/nltk_data/)
+- Парное сравнение GigaChat, DeepSeek и YandexGPT заново читает опубликованный файл баллов и проверяет состав трёх исходных разделов. [Таблица оценок](https://github.com/emiliaiskhakova/LLM-analysis/blob/main/resdata.xlsx)
